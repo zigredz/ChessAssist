@@ -57,7 +57,7 @@ object Engine {
             val piece = board.getPiece(Square.squareAt(i))
             if (piece == Piece.NONE) continue
 
-            val value = values[piece.fenSymbol.lowercaseChar()] ?: 0
+            val value = values[piece.fenSymbol.lowercase().first()] ?: 0
             score += if (piece.pieceSide == Side.WHITE) value else -value
         }
 
